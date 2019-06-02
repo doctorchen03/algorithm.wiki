@@ -1,18 +1,20 @@
+This blog contains some codes and notes written by me and my friend. We want to learn something new in AI as well as share what we put into our heads. Therefore, we decide to make them go public. In our opinion, AI knowledge could be described as some kind of hierarchical form shown below. Clear knowledge structure, better understanding for us.
+
 ![](https://i.imgur.com/VLftsNX.png)
 
--- prefix text goes here.
+Algorithm -> {Model, View, Controller}
 
 ![](https://i.imgur.com/6SaXyXv.png)
 
--- prefix text goes here.
+Controller -> {Deep Learning, Machine Learning}
 
 ![](https://i.imgur.com/1wKD28G.png)
 
--- prefix text goes here.
+Model -> {Data Structure}
 
 ![](https://i.imgur.com/BqFfdHO.png)
 
--- prefix text goes here.
+View -> {Data Visualization, Data Wrangling}
 
 Reference:
 
